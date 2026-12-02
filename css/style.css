@@ -96,14 +96,6 @@ h3 {
   margin: 0 auto;
 }
 
-.eyebrow {
-  margin-bottom: 0.85rem;
-  color: rgba(251, 251, 246, 0.86);
-  font-size: 0.95rem;
-  font-weight: 700;
-  letter-spacing: 0;
-}
-
 h1 {
   max-width: 9ch;
   margin-bottom: 1rem;
@@ -206,6 +198,18 @@ h2 {
   margin-bottom: 0.7rem;
 }
 
+.ecommerce-item__heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.8rem;
+}
+
+.ecommerce-item__role {
+  color: rgba(251, 251, 246, 0.78);
+  font: 600 1rem/1.35 var(--font-sans);
+}
+
 .ecommerce-item p,
 .ecommerce-item ul {
   max-width: 46ch;
@@ -220,6 +224,19 @@ h2 {
 
 .ecommerce-item li + li {
   margin-top: 0.45rem;
+}
+
+.ecommerce-item--featured {
+  grid-column: 1 / -1;
+}
+
+.ecommerce-item--featured p,
+.ecommerce-item--featured ul {
+  max-width: 72ch;
+}
+
+.ecommerce-item--featured ul {
+  margin-top: 0.75rem;
 }
 
 .project-list {
